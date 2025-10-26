@@ -21,7 +21,7 @@ class HomeSection extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(
-                "Hello, I'm",
+                "Hello,",
                 style: Theme.of(
                   context,
                 ).textTheme.headlineMedium?.copyWith(color: Colors.white70),
